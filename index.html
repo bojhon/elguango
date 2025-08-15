@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Juan y Santi 💖 de parte de May B</title>
+    <style>
+        body {
+            background-color: #ffebef;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            color: #d6336c;
+            padding: 20px;
+        }
+        img {
+            max-width: 90%;
+            max-height: 80vh;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+        #slideshow {
+            margin-top: 20px;
+        }
+        iframe {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>💖 Para Juan y Santi 💖 de parte de May B 💖</h1>
+
+    <div id="slideshow">
+        <img id="imagen" src="foto1.png" alt="Foto de amor">
+    </div>
+
+    <!-- Música de YouTube -->
+    <iframe width="0" height="0" src="https://www.youtube.com/embed/qbICGsPXdDo?autoplay=1&loop=1&playlist=qbICGsPXdDo" frameborder="0" allow="autoplay"></iframe>
+
+    <script>
+        let imagenes = ["foto1.png", "foto2.png", "foto3.png", "foto4.png", "foto5.png"];
+        let indice = 0;
+
+        function cambiarImagen() {
+            indice = (indice + 1) % imagenes.length;
+            document.getElementById("imagen").src = imagenes[indice];
+        }
+
+        setInterval(cambiarImagen, 3000); // Cambia cada 3 segundos
+    </script>
+
+</body>
+</html>
